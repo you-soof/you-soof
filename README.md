@@ -47,12 +47,10 @@ My work combines domain-specific engineering knowledge with software development
 
 ## Education & Recognition
 
-- Erasmus Mundus Joint Master's Scholarship recipient.
 - MSc — Smart Cities and Communities.
 - MSc — ICT Systems.
 - MSc — Smart Energy.
-- Certificate of Excellence — First in graduating master's cohort.
-- B.Eng. Civil Engineering — First-Class Honours.
+- B.Eng. Civil Engineering.
 
 ## Open to Opportunities
 
