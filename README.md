@@ -1,39 +1,61 @@
-# **Hi 👋, I'm Yusuf**  
-**Smart Cities || Computational Design || BIM || VR & AR || AI & Machine Learning || Digital Twins || Mobile App Development**  
+# Hi, I'm Shuaib Yusuf 👋
 
-Hello! I'm a **civil engineering graduate** currently pursuing a **double MSc in Smart Cities and Communities and Information & Communication Technologies (ICT)** under the **Erasmus Mundus program**. My work spans across **structural engineering, computational design, immersive AR/VR experiences, AI-driven solutions, mobile application development, web development, and digital twins**, with a strong focus on **automation, sustainability, and smart urban systems**.
+**Engineer | Applied AI, Computer Vision & Digital Twins | XR, BIM & Automation**
 
-In my academic and professional journey, I have worked on **BIM-driven automation, digital workflows, and AI-powered engineering applications**. I am particularly passionate about leveraging **machine learning, computer vision, and IoT** to enhance **smart cities and the built environment**.  
+I build digital solutions at the intersection of engineering, artificial intelligence and the built environment, with interests extending into industrial innovation, intelligent infrastructure and spatial computing.
 
-## 💻 **Ongoing Projects**  
-Some of my recent projects include:  
-- 🚧 **Developing a site-to-report mobile application** – leveraging **AI, ML, and computer vision** to detect structural defects, conduct **dimensional surveys**, and generate **quick as-built drawings & 3D models**.  
-- 🏙️ **Exploring digital twins** – integrating **wireless communication systems** and **computational design** to improve real-time urban monitoring.  
-- 📱 **Mobile app development** – focusing on **smart infrastructure solutions and urban innovation**.  
+I hold three master's degrees in ICT Systems, Smart Energy, and Smart Cities and Communities through the Erasmus Mundus Joint Master's programme, graduating with Distinction and ranking first in my cohort of 28 students. My academic background builds on a First-Class degree in Civil Engineering and professional engineering experience at Arup.
 
-## 📋 **Current Interests**  
-I am an **enthusiastic lifelong learner** with a passion for research and solving complex problems. My key areas of interest include:  
-- **Smart Cities & Digital Twins** 🌍 – Integrating AI, IoT, and data analytics for intelligent urban solutions.  
-- **Computational Design & Automation** 🏗️ – Enhancing structural engineering processes using parametric modeling and AI-driven workflows.  
-- **AI & Machine Learning** 🤖 – Applying ML for **automated defect detection**, digital twin analysis, and predictive modeling.  
-- **BIM & Digital Workflows** 🔗 – Developing **custom APIs** and automated design tools for engineering solutions.  
-- **Wireless Communication & IoT** 📡 – Exploring **AI-enabled wireless communication** for connected urban infrastructure.  
-- **Mobile & Web App Development** 📲 – Building intuitive applications for engineering, construction, and smart city solutions.  
+My work combines domain-specific engineering knowledge with software development, machine learning and computational methods to solve practical problems.
 
-## 🎯 **Exploring Collaborative Opportunities**  
-I am open to **collaborative projects, research, and internships** in:  
-✅ **Computational design & AI in AEC**  
-✅ **Smart city development & automation**  
-✅ **BIM-driven software development**  
-✅ **Machine learning applications for engineering**  
-✅ **Mobile app development for smart infrastructure**  
+## Areas of Focus
 
-## 🔗 **Connect with Me!**  
-🚀 Feel free to reach out for **collaborations, research discussions, or networking**:  
-- **LinkedIn**: [Yusuf Shuaib Olalekan](https://www.linkedin.com/in/yusuf-shuaib-olalekan)  
-- **GitHub**: [You-soof](https://github.com/you-soof) 
-- **Email**: shuaib.yusuf.olalekan@gmail.com  
+- **Applied AI & Machine Learning:** Deep learning, explainable AI, computer vision and predictive analytics.
+- **Digital Twins & Spatial Computing:** IoT-enabled systems, immersive visualisation, augmented and virtual reality.
+- **Computational Engineering:** Parametric modelling, BIM, structural analysis and workflow automation.
+- **Intelligent Infrastructure:** Structural health monitoring, anomaly detection and data-driven asset management.
+- **Industrial Digitalisation:** Engineering analytics, cloud applications and technology-enabled decision support.
 
+## Featured Projects
 
+| Project | Description |
+|---|---|
+| [Explainable Deep Learning for SHM](https://github.com/you-soof/explainable-shm-z24) | Convolutional autoencoders, spectral vibration analysis and SHAP-based explanations for structural damage detection. Achieved a mean AUROC of 0.987 across nine measurement zones at 80 mm settlement on the Z24 bridge benchmark. |
+| [Adaptive Bridge SHM](https://github.com/you-soof/adaptive-bridge-shm) | Data-driven environmental compensation and residual-based condition assessment using the KW51 railway bridge dataset. |
+| [CraVib – IoT & Digital Twin](https://github.com/you-soof/CraVib) | Integrated structural monitoring prototype combining Raspberry Pi sensors, edge computer vision, Azure cloud services and Unity WebGL visualisation. |
+| [Manufacturing Innovation Lab](https://github.com/you-soof/manufacturing-innovation-lab) | Industrial decision-support study combining synthetic production data, investment analysis, Monte Carlo simulation and stage-gate evaluation. |
+| [ATS Optimizer Cloud](https://github.com/you-soof/ats-optimizer-cloud) | Cloud-based simulation and decision-support application for thermal storage and heat pump optimisation. The original academic cloud deployment has been retired. |
+| [Apartment Energy Manager VR](https://github.com/you-soof/Digital-Twin---Apartment-Energy-Manager-VR-) | Exploratory immersive prototype for visualising and interacting with residential energy systems in virtual reality. |
 
+## Technical Toolkit
 
+| Domain | Technologies |
+|---|---|
+| Programming | Python, C#, Java, SQL, Git |
+| AI & Data Science | PyTorch, TensorFlow, scikit-learn, XGBoost, SHAP, YOLO, pandas, NumPy |
+| Spatial Computing | Unity, Vuforia, ONNX, AR/VR, WebGL |
+| Engineering & BIM | Revit, Navisworks, Rhino, Grasshopper, Dynamo, Tekla Structural Designer, Robot Structural Analysis |
+| IoT & Cloud | Raspberry Pi, MQTT, Azure, Google Cloud |
+| Currently Learning | AWS, Databricks, 3D reconstruction and spatial AI |
+
+## Currently Exploring
+
+- Spatial intelligence and 3D scene reconstruction.
+- AI-powered engineering and industrial decision-support systems.
+- Adaptive and explainable machine learning for infrastructure monitoring.
+- Scalable data engineering and cloud-based applications.
+
+## Education & Recognition
+
+- Erasmus Mundus Joint Master's Scholarship recipient.
+- MSc — Smart Cities and Communities.
+- MSc — ICT Systems.
+- MSc — Smart Energy.
+- Certificate of Excellence — First in graduating master's cohort.
+- B.Eng. Civil Engineering — First-Class Honours.
+
+## Open to Opportunities
+
+I am interested in industry and research opportunities involving applied AI, digital transformation, intelligent infrastructure, computational engineering and emerging digital technologies.
+
+You can explore my repositories to learn more about my work, technical interests and ongoing development.
