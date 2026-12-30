@@ -47,9 +47,9 @@ My work combines domain-specific engineering knowledge with software development
 
 ## Education & Recognition
 
-- MSc — Smart Cities and Communities.
-- MSc — ICT Systems.
-- MSc — Smart Energy.
+- MSc. Smart Cities and Communities.
+- MSc. ICT Systems.
+- MSc. Smart Energy.
 - B.Eng. Civil Engineering.
 
 ## Open to Opportunities
