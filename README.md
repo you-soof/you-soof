@@ -4,7 +4,7 @@
 
 I build digital solutions at the intersection of engineering, artificial intelligence and the built environment, with interests extending into industrial innovation, intelligent infrastructure and spatial computing.
 
-I hold three master's degrees in ICT Systems, Smart Energy, and Smart Cities and Communities through the Erasmus Mundus Joint Master's programme, graduating with Distinction and ranking first in my cohort of 28 students. My academic background builds on a First-Class degree in Civil Engineering and professional engineering experience at Arup.
+I hold three master's degrees in ICT Systems, Smart Energy, and Smart Cities and Communities through the Erasmus Mundus Joint Master's programme. My academic background builds on a degree in Civil Engineering and professional engineering experience at Arup.
 
 My work combines domain-specific engineering knowledge with software development, machine learning and computational methods to solve practical problems.
 
